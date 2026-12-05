@@ -16,13 +16,22 @@
       },
       "per_event": [
         {
-          "event_id": 1139,
-          "name": "UFC Fight Night: Adesanya vs Magomedov",
-          "event_date": "2026-12-05",
-          "n_picks": 14,
+          "event_id": 1144,
+          "name": "UFC 335: Oliveira vs. Lopes",
+          "event_date": "2026-12-12",
+          "n_picks": 9,
           "n_correct": 0,
           "n_wrong": 0,
-          "n_pending": 14
+          "n_pending": 9
+        },
+        {
+          "event_id": 1139,
+          "name": "UFC Fight Night: Adesanya vs Kopylov",
+          "event_date": "2026-12-05",
+          "n_picks": 12,
+          "n_correct": 0,
+          "n_wrong": 0,
+          "n_pending": 12
         },
         {
           "event_id": 1134,
@@ -433,7 +442,7 @@
         "model_artifact": "xgb_v1.json",
         "description": "Baseline: pre-fight Elo ratings (standard + modified) and title-fight flag only.",
         "feature_set": "legacy",
-        "trained_at": "2026-11-27T21:01:37.152705",
+        "trained_at": "2026-12-04T21:01:38.203004",
         "evaluation": {
           "method": "walk_forward",
           "test_years": [
@@ -510,13 +519,22 @@
       },
       "per_event": [
         {
-          "event_id": 1139,
-          "name": "UFC Fight Night: Adesanya vs Magomedov",
-          "event_date": "2026-12-05",
-          "n_picks": 14,
+          "event_id": 1144,
+          "name": "UFC 335: Oliveira vs. Lopes",
+          "event_date": "2026-12-12",
+          "n_picks": 9,
           "n_correct": 0,
           "n_wrong": 0,
-          "n_pending": 14
+          "n_pending": 9
+        },
+        {
+          "event_id": 1139,
+          "name": "UFC Fight Night: Adesanya vs Kopylov",
+          "event_date": "2026-12-05",
+          "n_picks": 12,
+          "n_correct": 0,
+          "n_wrong": 0,
+          "n_pending": 12
         },
         {
           "event_id": 1134,
@@ -939,7 +957,7 @@
         "model_artifact": "xgb_v2.json",
         "description": "Elo + historical striking accuracy/volume/defense, takedown accuracy, and grappling aggression.",
         "feature_set": "legacy",
-        "trained_at": "2026-11-27T21:01:39.486348",
+        "trained_at": "2026-12-04T21:01:40.139055",
         "evaluation": {
           "method": "walk_forward",
           "test_years": [
@@ -1063,13 +1081,22 @@
       },
       "per_event": [
         {
-          "event_id": 1139,
-          "name": "UFC Fight Night: Adesanya vs Magomedov",
-          "event_date": "2026-12-05",
-          "n_picks": 14,
+          "event_id": 1144,
+          "name": "UFC 335: Oliveira vs. Lopes",
+          "event_date": "2026-12-12",
+          "n_picks": 9,
           "n_correct": 0,
           "n_wrong": 0,
-          "n_pending": 14
+          "n_pending": 9
+        },
+        {
+          "event_id": 1139,
+          "name": "UFC Fight Night: Adesanya vs Kopylov",
+          "event_date": "2026-12-05",
+          "n_picks": 12,
+          "n_correct": 0,
+          "n_wrong": 0,
+          "n_pending": 12
         },
         {
           "event_id": 1134,
@@ -1276,7 +1303,7 @@
         "model_artifact": "xgb_v3.json",
         "description": "Tuned Elo + fight history (experience, win rate, finish rate, KO losses, layoff, streak, recent form, age). No fighter_stats.",
         "feature_set": "v3",
-        "trained_at": "2026-11-27T21:01:43.591786",
+        "trained_at": "2026-12-04T21:01:43.741658",
         "evaluation": {
           "method": "walk_forward",
           "test_years": [
