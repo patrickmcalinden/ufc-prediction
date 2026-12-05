@@ -2,14 +2,14 @@
   "event": {
     "event_id": 1139,
     "espn_event_id": "600062700",
-    "name": "UFC Fight Night: Adesanya vs Magomedov",
+    "name": "UFC Fight Night: Adesanya vs Kopylov",
     "location": "ANB Arena, Riyadh, Saudi Arabia",
     "event_date": "2026-12-05",
     "deployed_at": "2026-11-28T02:01:43.607953+00:00"
   },
   "fights": [
     {
-      "fight_id": 11836,
+      "fight_id": 11964,
       "card_order": 0,
       "weight_class": null,
       "is_title_fight": false,
@@ -28,58 +28,18 @@
         "current_elo_modified": 1618.77
       },
       "fighter_b": {
-        "fighter_id": 14464,
-        "name": "Shara Magomedov",
+        "fighter_id": 65,
+        "name": "Roman Kopylov",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 17,
-        "record_losses": 1,
+        "record_wins": 16,
+        "record_losses": 5,
         "record_draws": 0,
-        "current_elo_standard": 1574.01,
-        "current_elo_modified": 1588.44
+        "current_elo_standard": 1558.02,
+        "current_elo_modified": 1569.84
       },
-      "predictions": [
-        {
-          "prediction_id": 3260,
-          "model_version": "v1",
-          "predicted_winner_id": 14464,
-          "win_probability": 0.5842,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3274,
-          "model_version": "v2",
-          "predicted_winner_id": 14464,
-          "win_probability": 0.7038,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3288,
-          "model_version": "v3",
-          "predicted_winner_id": 14464,
-          "win_probability": 0.6354,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3260,
-        "model_version": "v1",
-        "predicted_winner_id": 14464,
-        "win_probability": 0.5842,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
+      "predictions": [],
+      "prediction": null
     },
     {
       "fight_id": 11837,
@@ -155,7 +115,7 @@
       }
     },
     {
-      "fight_id": 11838,
+      "fight_id": 11936,
       "card_order": 2,
       "weight_class": null,
       "is_title_fight": false,
@@ -163,53 +123,53 @@
       "method": null,
       "round": null,
       "fighter_a": {
-        "fighter_id": 10137,
-        "name": "Serghei Spivac",
+        "fighter_id": 16639,
+        "name": "Luke Riley",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 18,
-        "record_losses": 7,
-        "record_draws": 0,
-        "current_elo_standard": 1542.7,
-        "current_elo_modified": 1545.05
-      },
-      "fighter_b": {
-        "fighter_id": 15681,
-        "name": "Mario Pinto",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 13,
+        "record_wins": 14,
         "record_losses": 0,
         "record_draws": 0,
-        "current_elo_standard": 1576.19,
-        "current_elo_modified": 1588.69
+        "current_elo_standard": 1545.17,
+        "current_elo_modified": 1549.21
+      },
+      "fighter_b": {
+        "fighter_id": 14939,
+        "name": "Gabriel Santos",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 12,
+        "record_losses": 2,
+        "record_draws": 0,
+        "current_elo_standard": 1506.04,
+        "current_elo_modified": 1507.0
       },
       "predictions": [
         {
-          "prediction_id": 3262,
+          "prediction_id": 3272,
           "model_version": "v1",
-          "predicted_winner_id": 15681,
-          "win_probability": 0.5644,
+          "predicted_winner_id": 16639,
+          "win_probability": 0.5725,
           "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
           "was_correct": null,
           "actual_winner_id": null,
           "graded_at": null
         },
         {
-          "prediction_id": 3276,
+          "prediction_id": 3286,
           "model_version": "v2",
-          "predicted_winner_id": 15681,
-          "win_probability": 0.6122,
+          "predicted_winner_id": 16639,
+          "win_probability": 0.5505,
           "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
           "was_correct": null,
           "actual_winner_id": null,
           "graded_at": null
         },
         {
-          "prediction_id": 3290,
+          "prediction_id": 3300,
           "model_version": "v3",
-          "predicted_winner_id": 15681,
-          "win_probability": 0.6647,
+          "predicted_winner_id": 16639,
+          "win_probability": 0.6764,
           "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
           "was_correct": null,
           "actual_winner_id": null,
@@ -217,10 +177,10 @@
         }
       ],
       "prediction": {
-        "prediction_id": 3262,
+        "prediction_id": 3272,
         "model_version": "v1",
-        "predicted_winner_id": 15681,
-        "win_probability": 0.5644,
+        "predicted_winner_id": 16639,
+        "win_probability": 0.5725,
         "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
         "was_correct": null,
         "actual_winner_id": null,
@@ -447,154 +407,8 @@
       }
     },
     {
-      "fight_id": 11936,
-      "card_order": 6,
-      "weight_class": null,
-      "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
-      "fighter_a": {
-        "fighter_id": 16639,
-        "name": "Luke Riley",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 14,
-        "record_losses": 0,
-        "record_draws": 0,
-        "current_elo_standard": 1545.17,
-        "current_elo_modified": 1549.21
-      },
-      "fighter_b": {
-        "fighter_id": 14939,
-        "name": "Gabriel Santos",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 12,
-        "record_losses": 2,
-        "record_draws": 0,
-        "current_elo_standard": 1506.04,
-        "current_elo_modified": 1507.0
-      },
-      "predictions": [
-        {
-          "prediction_id": 3272,
-          "model_version": "v1",
-          "predicted_winner_id": 16639,
-          "win_probability": 0.5725,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3286,
-          "model_version": "v2",
-          "predicted_winner_id": 16639,
-          "win_probability": 0.5505,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3300,
-          "model_version": "v3",
-          "predicted_winner_id": 16639,
-          "win_probability": 0.6764,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3272,
-        "model_version": "v1",
-        "predicted_winner_id": 16639,
-        "win_probability": 0.5725,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
-    },
-    {
-      "fight_id": 11842,
-      "card_order": 100,
-      "weight_class": null,
-      "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
-      "fighter_a": {
-        "fighter_id": 125,
-        "name": "Bruno Silva",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 15,
-        "record_losses": 9,
-        "record_draws": 2,
-        "current_elo_standard": 1489.92,
-        "current_elo_modified": 1485.04
-      },
-      "fighter_b": {
-        "fighter_id": 19,
-        "name": "Jafel Filho",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 17,
-        "record_losses": 5,
-        "record_draws": 0,
-        "current_elo_standard": 1512.72,
-        "current_elo_modified": 1515.74
-      },
-      "predictions": [
-        {
-          "prediction_id": 3266,
-          "model_version": "v1",
-          "predicted_winner_id": 19,
-          "win_probability": 0.5475,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3280,
-          "model_version": "v2",
-          "predicted_winner_id": 125,
-          "win_probability": 0.5303,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3294,
-          "model_version": "v3",
-          "predicted_winner_id": 19,
-          "win_probability": 0.6228,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3266,
-        "model_version": "v1",
-        "predicted_winner_id": 19,
-        "win_probability": 0.5475,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
-    },
-    {
       "fight_id": 11843,
-      "card_order": 101,
+      "card_order": 100,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -666,227 +480,8 @@
       }
     },
     {
-      "fight_id": 11844,
-      "card_order": 102,
-      "weight_class": null,
-      "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
-      "fighter_a": {
-        "fighter_id": 66,
-        "name": "Marco Tulio",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 14,
-        "record_losses": 3,
-        "record_draws": 0,
-        "current_elo_standard": 1525.99,
-        "current_elo_modified": 1522.76
-      },
-      "fighter_b": {
-        "fighter_id": 9914,
-        "name": "JunYong Park",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 19,
-        "record_losses": 7,
-        "record_draws": 0,
-        "current_elo_standard": 1568.73,
-        "current_elo_modified": 1574.62
-      },
-      "predictions": [
-        {
-          "prediction_id": 3268,
-          "model_version": "v1",
-          "predicted_winner_id": 9914,
-          "win_probability": 0.5663,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3282,
-          "model_version": "v2",
-          "predicted_winner_id": 9914,
-          "win_probability": 0.5413,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3296,
-          "model_version": "v3",
-          "predicted_winner_id": 66,
-          "win_probability": 0.5904,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3268,
-        "model_version": "v1",
-        "predicted_winner_id": 9914,
-        "win_probability": 0.5663,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
-    },
-    {
-      "fight_id": 11845,
-      "card_order": 103,
-      "weight_class": null,
-      "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
-      "fighter_a": {
-        "fighter_id": 22673,
-        "name": "Pavel Andrusca",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 9,
-        "record_losses": 0,
-        "record_draws": 0,
-        "current_elo_standard": 1520.8,
-        "current_elo_modified": 1532.08
-      },
-      "fighter_b": {
-        "fighter_id": 22778,
-        "name": "Mehemmedeli Osmanli",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 12,
-        "record_losses": 2,
-        "record_draws": 0,
-        "current_elo_standard": 1484.0,
-        "current_elo_modified": 1482.0
-      },
-      "predictions": [
-        {
-          "prediction_id": 3269,
-          "model_version": "v1",
-          "predicted_winner_id": 22673,
-          "win_probability": 0.6517,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3283,
-          "model_version": "v2",
-          "predicted_winner_id": 22673,
-          "win_probability": 0.6949,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3297,
-          "model_version": "v3",
-          "predicted_winner_id": 22673,
-          "win_probability": 0.5741,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3269,
-        "model_version": "v1",
-        "predicted_winner_id": 22673,
-        "win_probability": 0.6517,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
-    },
-    {
-      "fight_id": 11846,
-      "card_order": 104,
-      "weight_class": null,
-      "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
-      "fighter_a": {
-        "fighter_id": 22647,
-        "name": "Modestino Rodrigues",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 8,
-        "record_losses": 1,
-        "record_draws": 0,
-        "current_elo_standard": 1515.23,
-        "current_elo_modified": 1516.07
-      },
-      "fighter_b": {
-        "fighter_id": 15835,
-        "name": "Matthieu Letho Duclos",
-        "nickname": null,
-        "weight_class": null,
-        "record_wins": 11,
-        "record_losses": 3,
-        "record_draws": 0,
-        "current_elo_standard": 1502.87,
-        "current_elo_modified": 1505.06
-      },
-      "predictions": [
-        {
-          "prediction_id": 3270,
-          "model_version": "v1",
-          "predicted_winner_id": 22647,
-          "win_probability": 0.5577,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3284,
-          "model_version": "v2",
-          "predicted_winner_id": 22647,
-          "win_probability": 0.5037,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        },
-        {
-          "prediction_id": 3298,
-          "model_version": "v3",
-          "predicted_winner_id": 22647,
-          "win_probability": 0.6471,
-          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
-        }
-      ],
-      "prediction": {
-        "prediction_id": 3270,
-        "model_version": "v1",
-        "predicted_winner_id": 22647,
-        "win_probability": 0.5577,
-        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
-      }
-    },
-    {
       "fight_id": 11847,
-      "card_order": 105,
+      "card_order": 101,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -959,7 +554,7 @@
     },
     {
       "fight_id": 11943,
-      "card_order": 106,
+      "card_order": 102,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -1029,6 +624,331 @@
         "actual_winner_id": null,
         "graded_at": null
       }
+    },
+    {
+      "fight_id": 11846,
+      "card_order": 103,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 22647,
+        "name": "Modestino Rodrigues",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 8,
+        "record_losses": 1,
+        "record_draws": 0,
+        "current_elo_standard": 1515.23,
+        "current_elo_modified": 1516.07
+      },
+      "fighter_b": {
+        "fighter_id": 15835,
+        "name": "Matthieu Letho Duclos",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 11,
+        "record_losses": 3,
+        "record_draws": 0,
+        "current_elo_standard": 1502.87,
+        "current_elo_modified": 1505.06
+      },
+      "predictions": [
+        {
+          "prediction_id": 3270,
+          "model_version": "v1",
+          "predicted_winner_id": 22647,
+          "win_probability": 0.5577,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3284,
+          "model_version": "v2",
+          "predicted_winner_id": 22647,
+          "win_probability": 0.5037,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3298,
+          "model_version": "v3",
+          "predicted_winner_id": 22647,
+          "win_probability": 0.6471,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3270,
+        "model_version": "v1",
+        "predicted_winner_id": 22647,
+        "win_probability": 0.5577,
+        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+        "was_correct": null,
+        "actual_winner_id": null,
+        "graded_at": null
+      }
+    },
+    {
+      "fight_id": 11842,
+      "card_order": 104,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 125,
+        "name": "Bruno Silva",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 15,
+        "record_losses": 9,
+        "record_draws": 2,
+        "current_elo_standard": 1489.92,
+        "current_elo_modified": 1485.04
+      },
+      "fighter_b": {
+        "fighter_id": 19,
+        "name": "Jafel Filho",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 17,
+        "record_losses": 5,
+        "record_draws": 0,
+        "current_elo_standard": 1512.72,
+        "current_elo_modified": 1515.74
+      },
+      "predictions": [
+        {
+          "prediction_id": 3266,
+          "model_version": "v1",
+          "predicted_winner_id": 19,
+          "win_probability": 0.5475,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3280,
+          "model_version": "v2",
+          "predicted_winner_id": 125,
+          "win_probability": 0.5303,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3294,
+          "model_version": "v3",
+          "predicted_winner_id": 19,
+          "win_probability": 0.6228,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3266,
+        "model_version": "v1",
+        "predicted_winner_id": 19,
+        "win_probability": 0.5475,
+        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+        "was_correct": null,
+        "actual_winner_id": null,
+        "graded_at": null
+      }
+    },
+    {
+      "fight_id": 11845,
+      "card_order": 105,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 22673,
+        "name": "Pavel Andrusca",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 9,
+        "record_losses": 0,
+        "record_draws": 0,
+        "current_elo_standard": 1520.8,
+        "current_elo_modified": 1532.08
+      },
+      "fighter_b": {
+        "fighter_id": 22778,
+        "name": "Mehemmedeli Osmanli",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 13,
+        "record_losses": 2,
+        "record_draws": 0,
+        "current_elo_standard": 1484.0,
+        "current_elo_modified": 1482.0
+      },
+      "predictions": [
+        {
+          "prediction_id": 3269,
+          "model_version": "v1",
+          "predicted_winner_id": 22673,
+          "win_probability": 0.6517,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3283,
+          "model_version": "v2",
+          "predicted_winner_id": 22673,
+          "win_probability": 0.6949,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3297,
+          "model_version": "v3",
+          "predicted_winner_id": 22673,
+          "win_probability": 0.5741,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3269,
+        "model_version": "v1",
+        "predicted_winner_id": 22673,
+        "win_probability": 0.6517,
+        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+        "was_correct": null,
+        "actual_winner_id": null,
+        "graded_at": null
+      }
+    },
+    {
+      "fight_id": 11844,
+      "card_order": 106,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 66,
+        "name": "Marco Tulio",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 14,
+        "record_losses": 3,
+        "record_draws": 0,
+        "current_elo_standard": 1525.99,
+        "current_elo_modified": 1522.76
+      },
+      "fighter_b": {
+        "fighter_id": 9914,
+        "name": "JunYong Park",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 19,
+        "record_losses": 7,
+        "record_draws": 0,
+        "current_elo_standard": 1568.73,
+        "current_elo_modified": 1574.62
+      },
+      "predictions": [
+        {
+          "prediction_id": 3268,
+          "model_version": "v1",
+          "predicted_winner_id": 9914,
+          "win_probability": 0.5663,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3282,
+          "model_version": "v2",
+          "predicted_winner_id": 9914,
+          "win_probability": 0.5413,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        },
+        {
+          "prediction_id": 3296,
+          "model_version": "v3",
+          "predicted_winner_id": 66,
+          "win_probability": 0.5904,
+          "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+          "was_correct": null,
+          "actual_winner_id": null,
+          "graded_at": null
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3268,
+        "model_version": "v1",
+        "predicted_winner_id": 9914,
+        "win_probability": 0.5663,
+        "snapshot_at": "2026-11-28T02:01:43.607953+00:00",
+        "was_correct": null,
+        "actual_winner_id": null,
+        "graded_at": null
+      }
+    },
+    {
+      "fight_id": 11977,
+      "card_order": 107,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 23958,
+        "name": "Anvarbek Daniyalbekov",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 14,
+        "record_losses": 1,
+        "record_draws": 0,
+        "current_elo_standard": null,
+        "current_elo_modified": null
+      },
+      "fighter_b": {
+        "fighter_id": 34,
+        "name": "Robert Bryczek",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 18,
+        "record_losses": 8,
+        "record_draws": 0,
+        "current_elo_standard": 1473.44,
+        "current_elo_modified": 1473.75
+      },
+      "predictions": [],
+      "prediction": null
     }
   ],
   "models": [
