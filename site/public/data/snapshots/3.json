@@ -411,10 +411,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 30,
-        "record_losses": 1,
+        "record_losses": 2,
         "record_draws": 0,
-        "current_elo_standard": 1541.17,
-        "current_elo_modified": 1563.71
+        "current_elo_standard": 1529.1,
+        "current_elo_modified": 1546.84
       },
       "predictions": [
         {
@@ -474,10 +474,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 21,
-        "record_losses": 5,
+        "record_losses": 6,
         "record_draws": 0,
-        "current_elo_standard": 1530.0,
-        "current_elo_modified": 1520.83
+        "current_elo_standard": 1513.33,
+        "current_elo_modified": 1501.63
       },
       "predictions": [
         {
@@ -588,11 +588,11 @@
         "name": "Roman Kopylov",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 16,
+        "record_wins": 17,
         "record_losses": 5,
         "record_draws": 0,
-        "current_elo_standard": 1558.02,
-        "current_elo_modified": 1569.84
+        "current_elo_standard": 1575.74,
+        "current_elo_modified": 1597.2
       },
       "fighter_b": {
         "fighter_id": 66,
@@ -600,10 +600,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 14,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1525.99,
-        "current_elo_modified": 1522.76
+        "current_elo_standard": 1511.95,
+        "current_elo_modified": 1503.61
       },
       "predictions": [
         {

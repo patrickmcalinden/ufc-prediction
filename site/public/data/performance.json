@@ -8,11 +8,11 @@
   "by_model": {
     "v1": {
       "totals": {
-        "graded": 260,
-        "correct": 144,
-        "wrong": 116,
-        "accuracy": 0.5538461538461539,
-        "log_loss": 0.6846471508200757
+        "graded": 274,
+        "correct": 154,
+        "wrong": 120,
+        "accuracy": 0.5620437956204379,
+        "log_loss": 0.6834141533342584
       },
       "per_event": [
         {
@@ -28,10 +28,10 @@
           "event_id": 1139,
           "name": "UFC Fight Night: Adesanya vs Kopylov",
           "event_date": "2026-12-05",
-          "n_picks": 12,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 12
+          "n_picks": 14,
+          "n_correct": 10,
+          "n_wrong": 4,
+          "n_pending": 0
         },
         {
           "event_id": 1134,
@@ -226,26 +226,26 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 108,
-          "actual_win_rate": 0.49074074074074076,
+          "n": 112,
+          "actual_win_rate": 0.5,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 66,
-          "actual_win_rate": 0.5606060606060606,
+          "n": 72,
+          "actual_win_rate": 0.5833333333333334,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 42,
-          "actual_win_rate": 0.5952380952380952,
+          "n": 44,
+          "actual_win_rate": 0.5909090909090909,
           "bucket_center": 0.625
         },
         {
           "bin": 3,
-          "n": 18,
-          "actual_win_rate": 0.7777777777777778,
+          "n": 20,
+          "actual_win_rate": 0.75,
           "bucket_center": 0.675
         },
         {
@@ -435,6 +435,14 @@
           "n_correct_so_far": 144,
           "n_picks_so_far": 260,
           "accuracy_so_far": 0.5538461538461539
+        },
+        {
+          "event_id": 1139,
+          "event_date": "2026-12-05",
+          "event_name": "UFC Fight Night: Adesanya vs Kopylov",
+          "n_correct_so_far": 154,
+          "n_picks_so_far": 274,
+          "accuracy_so_far": 0.5620437956204379
         }
       ],
       "meta": {
@@ -511,11 +519,11 @@
     },
     "v2": {
       "totals": {
-        "graded": 260,
-        "correct": 143,
-        "wrong": 117,
-        "accuracy": 0.55,
-        "log_loss": 0.7038297615162064
+        "graded": 274,
+        "correct": 150,
+        "wrong": 124,
+        "accuracy": 0.5474452554744526,
+        "log_loss": 0.7021545965453638
       },
       "per_event": [
         {
@@ -531,10 +539,10 @@
           "event_id": 1139,
           "name": "UFC Fight Night: Adesanya vs Kopylov",
           "event_date": "2026-12-05",
-          "n_picks": 12,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 12
+          "n_picks": 14,
+          "n_correct": 7,
+          "n_wrong": 7,
+          "n_pending": 0
         },
         {
           "event_id": 1134,
@@ -729,26 +737,26 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 82,
-          "actual_win_rate": 0.45121951219512196,
+          "n": 89,
+          "actual_win_rate": 0.43820224719101125,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 60,
-          "actual_win_rate": 0.6,
+          "n": 63,
+          "actual_win_rate": 0.6190476190476191,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 36,
-          "actual_win_rate": 0.5,
+          "n": 38,
+          "actual_win_rate": 0.47368421052631576,
           "bucket_center": 0.625
         },
         {
           "bin": 3,
-          "n": 26,
-          "actual_win_rate": 0.7307692307692307,
+          "n": 28,
+          "actual_win_rate": 0.75,
           "bucket_center": 0.675
         },
         {
@@ -950,6 +958,14 @@
           "n_correct_so_far": 143,
           "n_picks_so_far": 260,
           "accuracy_so_far": 0.55
+        },
+        {
+          "event_id": 1139,
+          "event_date": "2026-12-05",
+          "event_name": "UFC Fight Night: Adesanya vs Kopylov",
+          "n_correct_so_far": 150,
+          "n_picks_so_far": 274,
+          "accuracy_so_far": 0.5474452554744526
         }
       ],
       "meta": {
@@ -1073,11 +1089,11 @@
     },
     "v3": {
       "totals": {
-        "graded": 114,
-        "correct": 68,
-        "wrong": 46,
-        "accuracy": 0.5964912280701754,
-        "log_loss": 0.6590663586686227
+        "graded": 128,
+        "correct": 78,
+        "wrong": 50,
+        "accuracy": 0.609375,
+        "log_loss": 0.6522835428677313
       },
       "per_event": [
         {
@@ -1093,10 +1109,10 @@
           "event_id": 1139,
           "name": "UFC Fight Night: Adesanya vs Kopylov",
           "event_date": "2026-12-05",
-          "n_picks": 12,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 12
+          "n_picks": 14,
+          "n_correct": 10,
+          "n_wrong": 4,
+          "n_pending": 0
         },
         {
           "event_id": 1134,
@@ -1183,32 +1199,32 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 24,
-          "actual_win_rate": 0.5416666666666666,
+          "n": 29,
+          "actual_win_rate": 0.5517241379310345,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 29,
-          "actual_win_rate": 0.4827586206896552,
+          "n": 31,
+          "actual_win_rate": 0.4838709677419355,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 19,
-          "actual_win_rate": 0.5263157894736842,
+          "n": 22,
+          "actual_win_rate": 0.5454545454545454,
           "bucket_center": 0.625
         },
         {
           "bin": 3,
-          "n": 13,
+          "n": 15,
           "actual_win_rate": 1.0,
           "bucket_center": 0.675
         },
         {
           "bin": 4,
-          "n": 20,
-          "actual_win_rate": 0.55,
+          "n": 22,
+          "actual_win_rate": 0.5909090909090909,
           "bucket_center": 0.725
         },
         {
@@ -1296,6 +1312,14 @@
           "n_correct_so_far": 68,
           "n_picks_so_far": 114,
           "accuracy_so_far": 0.5964912280701754
+        },
+        {
+          "event_id": 1139,
+          "event_date": "2026-12-05",
+          "event_name": "UFC Fight Night: Adesanya vs Kopylov",
+          "n_correct_so_far": 78,
+          "n_picks_so_far": 128,
+          "accuracy_so_far": 0.609375
         }
       ],
       "meta": {

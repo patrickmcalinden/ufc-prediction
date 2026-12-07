@@ -85,10 +85,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 20,
-        "record_losses": 12,
+        "record_losses": 13,
         "record_draws": 1,
-        "current_elo_standard": 1496.65,
-        "current_elo_modified": 1490.48
+        "current_elo_standard": 1481.49,
+        "current_elo_modified": 1472.92
       },
       "fighter_b": {
         "fighter_id": 15452,
@@ -599,11 +599,11 @@
         "name": "Levan Chokheli",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 15,
+        "record_wins": 16,
         "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1515.26,
-        "current_elo_modified": 1516.04
+        "current_elo_standard": 1532.01,
+        "current_elo_modified": 1537.27
       },
       "predictions": [
         {

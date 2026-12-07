@@ -324,11 +324,11 @@
         "name": "Roman Kopylov",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 16,
+        "record_wins": 17,
         "record_losses": 5,
         "record_draws": 0,
-        "current_elo_standard": 1558.02,
-        "current_elo_modified": 1569.84
+        "current_elo_standard": 1575.74,
+        "current_elo_modified": 1597.2
       },
       "predictions": [
         {
