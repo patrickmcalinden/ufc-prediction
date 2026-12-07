@@ -32,11 +32,11 @@
         "name": "Ian Machado Garry",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 17,
+        "record_wins": 18,
         "record_losses": 2,
         "record_draws": 0,
-        "current_elo_standard": 1628.33,
-        "current_elo_modified": 1670.2
+        "current_elo_standard": 1640.4,
+        "current_elo_modified": 1685.53
       },
       "predictions": [
         {

@@ -241,10 +241,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 13,
-        "record_losses": 2,
+        "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1484.0,
-        "current_elo_modified": 1482.0
+        "current_elo_standard": 1469.69,
+        "current_elo_modified": 1464.93
       },
       "fighter_b": {
         "fighter_id": 22779,
@@ -471,10 +471,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 18,
-        "record_losses": 8,
+        "record_losses": 9,
         "record_draws": 0,
-        "current_elo_standard": 1473.44,
-        "current_elo_modified": 1473.75
+        "current_elo_standard": 1458.66,
+        "current_elo_modified": 1457.11
       },
       "predictions": [
         {
@@ -605,11 +605,11 @@
         "name": "Elves Brener",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 17,
+        "record_wins": 18,
         "record_losses": 6,
         "record_draws": 0,
-        "current_elo_standard": 1515.6,
-        "current_elo_modified": 1513.0
+        "current_elo_standard": 1532.26,
+        "current_elo_modified": 1532.69
       },
       "fighter_b": {
         "fighter_id": 18071,
