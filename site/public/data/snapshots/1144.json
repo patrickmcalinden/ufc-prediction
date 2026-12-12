@@ -228,8 +228,74 @@
       }
     },
     {
-      "fight_id": 11902,
+      "fight_id": 12004,
       "card_order": 3,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 55,
+        "name": "King Green",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 36,
+        "record_losses": 18,
+        "record_draws": 1,
+        "current_elo_standard": 1571.37,
+        "current_elo_modified": 1575.18
+      },
+      "fighter_b": {
+        "fighter_id": 8085,
+        "name": "Jared Gordon",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 21,
+        "record_losses": 10,
+        "record_draws": 0,
+        "current_elo_standard": 1509.33,
+        "current_elo_modified": 1499.59
+      },
+      "predictions": [],
+      "prediction": null
+    },
+    {
+      "fight_id": 12005,
+      "card_order": 4,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 16859,
+        "name": "Damian Pinas",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 11,
+        "record_losses": 1,
+        "record_draws": 0,
+        "current_elo_standard": 1560.43,
+        "current_elo_modified": 1567.65
+      },
+      "fighter_b": {
+        "fighter_id": 17062,
+        "name": "Chris Ewert",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 9,
+        "record_losses": 2,
+        "record_draws": 0,
+        "current_elo_standard": 1483.26,
+        "current_elo_modified": 1482.2
+      },
+      "predictions": [],
+      "prediction": null
+    },
+    {
+      "fight_id": 11902,
+      "card_order": 100,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -302,7 +368,7 @@
     },
     {
       "fight_id": 11982,
-      "card_order": 100,
+      "card_order": 101,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -375,7 +441,7 @@
     },
     {
       "fight_id": 11983,
-      "card_order": 101,
+      "card_order": 102,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -448,7 +514,7 @@
     },
     {
       "fight_id": 11904,
-      "card_order": 102,
+      "card_order": 103,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
@@ -593,8 +659,74 @@
       }
     },
     {
-      "fight_id": 11950,
+      "fight_id": 12011,
       "card_order": 201,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 73,
+        "name": "Malcolm Wellmaker",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 10,
+        "record_losses": 3,
+        "record_draws": 0,
+        "current_elo_standard": 1493.05,
+        "current_elo_modified": 1492.13
+      },
+      "fighter_b": {
+        "fighter_id": 17107,
+        "name": "John Yannis",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 10,
+        "record_losses": 5,
+        "record_draws": 0,
+        "current_elo_standard": 1486.93,
+        "current_elo_modified": 1482.92
+      },
+      "predictions": [],
+      "prediction": null
+    },
+    {
+      "fight_id": 12012,
+      "card_order": 202,
+      "weight_class": null,
+      "is_title_fight": false,
+      "winner_id": null,
+      "method": null,
+      "round": null,
+      "fighter_a": {
+        "fighter_id": 115,
+        "name": "Angela Hill",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 19,
+        "record_losses": 16,
+        "record_draws": 0,
+        "current_elo_standard": 1504.93,
+        "current_elo_modified": 1502.01
+      },
+      "fighter_b": {
+        "fighter_id": 16948,
+        "name": "Shanelle Dyer",
+        "nickname": null,
+        "weight_class": null,
+        "record_wins": 8,
+        "record_losses": 1,
+        "record_draws": 0,
+        "current_elo_standard": 1514.85,
+        "current_elo_modified": 1513.26
+      },
+      "predictions": [],
+      "prediction": null
+    },
+    {
+      "fight_id": 11950,
+      "card_order": 203,
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
