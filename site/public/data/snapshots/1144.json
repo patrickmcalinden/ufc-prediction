@@ -13,30 +13,30 @@
       "card_order": 0,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 139,
+      "method": "KO/TKO",
+      "round": 1,
       "fighter_a": {
         "fighter_id": 2377,
         "name": "Charles Oliveira",
         "nickname": null,
         "weight_class": null,
         "record_wins": 37,
-        "record_losses": 11,
+        "record_losses": 12,
         "record_draws": 0,
-        "current_elo_standard": 1689.34,
-        "current_elo_modified": 1740.59
+        "current_elo_standard": 1668.37,
+        "current_elo_modified": 1708.41
       },
       "fighter_b": {
         "fighter_id": 139,
         "name": "Diego Lopes",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 28,
+        "record_wins": 29,
         "record_losses": 8,
         "record_draws": 0,
-        "current_elo_standard": 1577.77,
-        "current_elo_modified": 1617.17
+        "current_elo_standard": 1598.74,
+        "current_elo_modified": 1649.36
       },
       "predictions": [
         {
@@ -45,9 +45,9 @@
           "predicted_winner_id": 2377,
           "win_probability": 0.7189,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 139,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3313,
@@ -55,9 +55,9 @@
           "predicted_winner_id": 2377,
           "win_probability": 0.8276,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 139,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3322,
@@ -65,9 +65,9 @@
           "predicted_winner_id": 2377,
           "win_probability": 0.5205,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 139,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -76,9 +76,9 @@
         "predicted_winner_id": 2377,
         "win_probability": 0.7189,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 139,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -86,19 +86,19 @@
       "card_order": 1,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 131,
+      "method": "KO/TKO",
+      "round": 2,
       "fighter_a": {
         "fighter_id": 131,
         "name": "Alex Pereira",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 13,
+        "record_wins": 14,
         "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1625.25,
-        "current_elo_modified": 1677.13
+        "current_elo_standard": 1640.45,
+        "current_elo_modified": 1698.73
       },
       "fighter_b": {
         "fighter_id": 99,
@@ -106,10 +106,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 21,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1607.85,
-        "current_elo_modified": 1642.26
+        "current_elo_standard": 1592.65,
+        "current_elo_modified": 1620.66
       },
       "predictions": [
         {
@@ -118,9 +118,9 @@
           "predicted_winner_id": 99,
           "win_probability": 0.5565,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 131,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3314,
@@ -128,9 +128,9 @@
           "predicted_winner_id": 131,
           "win_probability": 0.709,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 131,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3323,
@@ -138,9 +138,9 @@
           "predicted_winner_id": 99,
           "win_probability": 0.5186,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 131,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -149,9 +149,9 @@
         "predicted_winner_id": 99,
         "win_probability": 0.5565,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 131,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -159,19 +159,19 @@
       "card_order": 2,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 6968,
+      "method": "U Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 6968,
         "name": "Brandon Moreno",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 24,
+        "record_wins": 25,
         "record_losses": 10,
         "record_draws": 2,
-        "current_elo_standard": 1578.16,
-        "current_elo_modified": 1596.04
+        "current_elo_standard": 1592.39,
+        "current_elo_modified": 1613.52
       },
       "fighter_b": {
         "fighter_id": 13256,
@@ -179,10 +179,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 20,
-        "record_losses": 9,
+        "record_losses": 10,
         "record_draws": 0,
-        "current_elo_standard": 1539.45,
-        "current_elo_modified": 1543.14
+        "current_elo_standard": 1525.23,
+        "current_elo_modified": 1522.97
       },
       "predictions": [
         {
@@ -191,9 +191,9 @@
           "predicted_winner_id": 13256,
           "win_probability": 0.5395,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 6968,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3315,
@@ -201,9 +201,9 @@
           "predicted_winner_id": 13256,
           "win_probability": 0.5286,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 6968,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3324,
@@ -211,9 +211,9 @@
           "predicted_winner_id": 6968,
           "win_probability": 0.6797,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 6968,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -222,9 +222,9 @@
         "predicted_winner_id": 13256,
         "win_probability": 0.5395,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 6968,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -232,52 +232,92 @@
       "card_order": 3,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 8085,
+      "method": "U Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 55,
         "name": "King Green",
         "nickname": null,
         "weight_class": null,
         "record_wins": 36,
-        "record_losses": 18,
+        "record_losses": 19,
         "record_draws": 1,
-        "current_elo_standard": 1571.37,
-        "current_elo_modified": 1575.18
+        "current_elo_standard": 1552.54,
+        "current_elo_modified": 1553.36
       },
       "fighter_b": {
         "fighter_id": 8085,
         "name": "Jared Gordon",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 21,
+        "record_wins": 22,
         "record_losses": 10,
         "record_draws": 0,
-        "current_elo_standard": 1509.33,
-        "current_elo_modified": 1499.59
+        "current_elo_standard": 1528.15,
+        "current_elo_modified": 1526.92
       },
-      "predictions": [],
-      "prediction": null
+      "predictions": [
+        {
+          "prediction_id": 3337,
+          "model_version": "v1",
+          "predicted_winner_id": 55,
+          "win_probability": 0.6331,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 8085,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3341,
+          "model_version": "v2",
+          "predicted_winner_id": 55,
+          "win_probability": 0.6408,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 8085,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3345,
+          "model_version": "v3",
+          "predicted_winner_id": 55,
+          "win_probability": 0.5508,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 8085,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3337,
+        "model_version": "v1",
+        "predicted_winner_id": 55,
+        "win_probability": 0.6331,
+        "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+        "was_correct": false,
+        "actual_winner_id": 8085,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
+      }
     },
     {
       "fight_id": 12005,
       "card_order": 4,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 16859,
+      "method": "KO/TKO",
+      "round": 1,
       "fighter_a": {
         "fighter_id": 16859,
         "name": "Damian Pinas",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 11,
+        "record_wins": 12,
         "record_losses": 1,
         "record_draws": 0,
-        "current_elo_standard": 1560.43,
-        "current_elo_modified": 1567.65
+        "current_elo_standard": 1572.93,
+        "current_elo_modified": 1580.5
       },
       "fighter_b": {
         "fighter_id": 17062,
@@ -285,43 +325,83 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 9,
-        "record_losses": 2,
+        "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1483.26,
-        "current_elo_modified": 1482.2
+        "current_elo_standard": 1470.76,
+        "current_elo_modified": 1465.46
       },
-      "predictions": [],
-      "prediction": null
+      "predictions": [
+        {
+          "prediction_id": 3338,
+          "model_version": "v1",
+          "predicted_winner_id": 16859,
+          "win_probability": 0.6912,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": true,
+          "actual_winner_id": 16859,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3342,
+          "model_version": "v2",
+          "predicted_winner_id": 16859,
+          "win_probability": 0.712,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": true,
+          "actual_winner_id": 16859,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3346,
+          "model_version": "v3",
+          "predicted_winner_id": 16859,
+          "win_probability": 0.8154,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": true,
+          "actual_winner_id": 16859,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3338,
+        "model_version": "v1",
+        "predicted_winner_id": 16859,
+        "win_probability": 0.6912,
+        "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+        "was_correct": true,
+        "actual_winner_id": 16859,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
+      }
     },
     {
       "fight_id": 11902,
       "card_order": 100,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 16671,
+      "method": "U Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 8289,
         "name": "Kyler Phillips",
         "nickname": null,
         "weight_class": null,
         "record_wins": 12,
-        "record_losses": 5,
+        "record_losses": 6,
         "record_draws": 0,
-        "current_elo_standard": 1536.81,
-        "current_elo_modified": 1535.89
+        "current_elo_standard": 1520.78,
+        "current_elo_modified": 1515.74
       },
       "fighter_b": {
         "fighter_id": 16671,
         "name": "Ethyn Ewing",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 10,
+        "record_wins": 11,
         "record_losses": 2,
         "record_draws": 0,
-        "current_elo_standard": 1536.06,
-        "current_elo_modified": 1549.14
+        "current_elo_standard": 1552.1,
+        "current_elo_modified": 1568.53
       },
       "predictions": [
         {
@@ -330,9 +410,9 @@
           "predicted_winner_id": 16671,
           "win_probability": 0.5299,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 16671,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3316,
@@ -340,9 +420,9 @@
           "predicted_winner_id": 16671,
           "win_probability": 0.6158,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 16671,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3325,
@@ -350,9 +430,9 @@
           "predicted_winner_id": 16671,
           "win_probability": 0.6034,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 16671,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -361,9 +441,9 @@
         "predicted_winner_id": 16671,
         "win_probability": 0.5299,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": true,
+        "actual_winner_id": 16671,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -372,8 +452,8 @@
       "weight_class": null,
       "is_title_fight": false,
       "winner_id": null,
-      "method": null,
-      "round": null,
+      "method": "No Contest",
+      "round": 2,
       "fighter_a": {
         "fighter_id": 9332,
         "name": "Chase Hooper",
@@ -405,7 +485,7 @@
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": null
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3311,
@@ -415,7 +495,7 @@
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": null
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3320,
@@ -425,7 +505,7 @@
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": null
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -436,7 +516,7 @@
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
         "was_correct": null,
         "actual_winner_id": null,
-        "graded_at": null
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -444,30 +524,30 @@
       "card_order": 102,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 112,
+      "method": "Sub",
+      "round": 2,
       "fighter_a": {
         "fighter_id": 8967,
         "name": "Chris Gutierrez",
         "nickname": null,
         "weight_class": null,
         "record_wins": 22,
-        "record_losses": 7,
+        "record_losses": 8,
         "record_draws": 2,
-        "current_elo_standard": 1583.08,
-        "current_elo_modified": 1589.01
+        "current_elo_standard": 1565.35,
+        "current_elo_modified": 1565.67
       },
       "fighter_b": {
         "fighter_id": 112,
         "name": "Cody Haddon",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 9,
+        "record_wins": 10,
         "record_losses": 1,
         "record_draws": 0,
-        "current_elo_standard": 1545.36,
-        "current_elo_modified": 1549.0
+        "current_elo_standard": 1563.09,
+        "current_elo_modified": 1575.02
       },
       "predictions": [
         {
@@ -476,9 +556,9 @@
           "predicted_winner_id": 8967,
           "win_probability": 0.5863,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 112,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3312,
@@ -486,9 +566,9 @@
           "predicted_winner_id": 112,
           "win_probability": 0.5527,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 112,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3321,
@@ -496,9 +576,9 @@
           "predicted_winner_id": 112,
           "win_probability": 0.6702,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 112,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -507,9 +587,9 @@
         "predicted_winner_id": 8967,
         "win_probability": 0.5863,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 112,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -517,30 +597,30 @@
       "card_order": 103,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 35,
+      "method": "KO/TKO",
+      "round": 1,
       "fighter_a": {
         "fighter_id": 22682,
         "name": "Quentin Pasley",
         "nickname": null,
         "weight_class": null,
         "record_wins": 4,
-        "record_losses": 0,
+        "record_losses": 1,
         "record_draws": 0,
-        "current_elo_standard": 1516.0,
-        "current_elo_modified": 1518.0
+        "current_elo_standard": 1497.61,
+        "current_elo_modified": 1499.89
       },
       "fighter_b": {
         "fighter_id": 35,
         "name": "Junior Tafa",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 7,
+        "record_wins": 8,
         "record_losses": 6,
         "record_draws": 0,
-        "current_elo_standard": 1463.79,
-        "current_elo_modified": 1457.34
+        "current_elo_standard": 1482.18,
+        "current_elo_modified": 1479.72
       },
       "predictions": [
         {
@@ -549,9 +629,9 @@
           "predicted_winner_id": 22682,
           "win_probability": 0.709,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 35,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3317,
@@ -559,9 +639,9 @@
           "predicted_winner_id": 22682,
           "win_probability": 0.6475,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 35,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3326,
@@ -569,9 +649,9 @@
           "predicted_winner_id": 22682,
           "win_probability": 0.7041,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 35,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -580,9 +660,9 @@
         "predicted_winner_id": 22682,
         "win_probability": 0.709,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 35,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -590,30 +670,30 @@
       "card_order": 200,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 18,
+      "method": "Sub",
+      "round": 2,
       "fighter_a": {
         "fighter_id": 84,
         "name": "Jacqueline Cavalcanti",
         "nickname": null,
         "weight_class": null,
         "record_wins": 10,
-        "record_losses": 2,
+        "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1557.93,
-        "current_elo_modified": 1561.35
+        "current_elo_standard": 1540.8,
+        "current_elo_modified": 1539.7
       },
       "fighter_b": {
         "fighter_id": 18,
         "name": "Michelle Montague",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 8,
+        "record_wins": 9,
         "record_losses": 0,
         "record_draws": 0,
-        "current_elo_standard": 1533.33,
-        "current_elo_modified": 1538.73
+        "current_elo_standard": 1550.46,
+        "current_elo_modified": 1561.82
       },
       "predictions": [
         {
@@ -622,9 +702,9 @@
           "predicted_winner_id": 84,
           "win_probability": 0.528,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 18,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3319,
@@ -632,9 +712,9 @@
           "predicted_winner_id": 18,
           "win_probability": 0.5506,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 18,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3328,
@@ -642,9 +722,9 @@
           "predicted_winner_id": 84,
           "win_probability": 0.6,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 18,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -653,9 +733,9 @@
         "predicted_winner_id": 84,
         "win_probability": 0.528,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": false,
+        "actual_winner_id": 18,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -663,52 +743,92 @@
       "card_order": 201,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 17107,
+      "method": "S Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 73,
         "name": "Malcolm Wellmaker",
         "nickname": null,
         "weight_class": null,
         "record_wins": 10,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1493.05,
-        "current_elo_modified": 1492.13
+        "current_elo_standard": 1476.77,
+        "current_elo_modified": 1474.71
       },
       "fighter_b": {
         "fighter_id": 17107,
         "name": "John Yannis",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 10,
+        "record_wins": 11,
         "record_losses": 5,
         "record_draws": 0,
-        "current_elo_standard": 1486.93,
-        "current_elo_modified": 1482.92
+        "current_elo_standard": 1503.22,
+        "current_elo_modified": 1500.91
       },
-      "predictions": [],
-      "prediction": null
+      "predictions": [
+        {
+          "prediction_id": 3335,
+          "model_version": "v1",
+          "predicted_winner_id": 73,
+          "win_probability": 0.5558,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 17107,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3339,
+          "model_version": "v2",
+          "predicted_winner_id": 73,
+          "win_probability": 0.5628,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 17107,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3343,
+          "model_version": "v3",
+          "predicted_winner_id": 17107,
+          "win_probability": 0.5017,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": true,
+          "actual_winner_id": 17107,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3335,
+        "model_version": "v1",
+        "predicted_winner_id": 73,
+        "win_probability": 0.5558,
+        "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+        "was_correct": false,
+        "actual_winner_id": 17107,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
+      }
     },
     {
       "fight_id": 12012,
       "card_order": 202,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 115,
+      "method": "U Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 115,
         "name": "Angela Hill",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 19,
+        "record_wins": 20,
         "record_losses": 16,
         "record_draws": 0,
-        "current_elo_standard": 1504.93,
-        "current_elo_modified": 1502.01
+        "current_elo_standard": 1521.38,
+        "current_elo_modified": 1521.41
       },
       "fighter_b": {
         "fighter_id": 16948,
@@ -716,32 +836,72 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 8,
-        "record_losses": 1,
+        "record_losses": 2,
         "record_draws": 0,
-        "current_elo_standard": 1514.85,
-        "current_elo_modified": 1513.26
+        "current_elo_standard": 1498.4,
+        "current_elo_modified": 1494.55
       },
-      "predictions": [],
-      "prediction": null
+      "predictions": [
+        {
+          "prediction_id": 3336,
+          "model_version": "v1",
+          "predicted_winner_id": 16948,
+          "win_probability": 0.5053,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 115,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3340,
+          "model_version": "v2",
+          "predicted_winner_id": 16948,
+          "win_probability": 0.5883,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 115,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        },
+        {
+          "prediction_id": 3344,
+          "model_version": "v3",
+          "predicted_winner_id": 16948,
+          "win_probability": 0.707,
+          "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+          "was_correct": false,
+          "actual_winner_id": 115,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
+        }
+      ],
+      "prediction": {
+        "prediction_id": 3336,
+        "model_version": "v1",
+        "predicted_winner_id": 16948,
+        "win_probability": 0.5053,
+        "snapshot_at": "2026-12-14T02:03:20.224096+00:00",
+        "was_correct": false,
+        "actual_winner_id": 115,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
+      }
     },
     {
       "fight_id": 11950,
       "card_order": 203,
       "weight_class": null,
       "is_title_fight": false,
-      "winner_id": null,
-      "method": null,
-      "round": null,
+      "winner_id": 16825,
+      "method": "U Dec",
+      "round": 3,
       "fighter_a": {
         "fighter_id": 16825,
         "name": "Roque Conceição",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 12,
+        "record_wins": 13,
         "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1500.74,
-        "current_elo_modified": 1500.93
+        "current_elo_standard": 1516.0,
+        "current_elo_modified": 1516.92
       },
       "fighter_b": {
         "fighter_id": 22629,
@@ -749,10 +909,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 9,
-        "record_losses": 1,
+        "record_losses": 2,
         "record_draws": 0,
-        "current_elo_standard": 1484.74,
-        "current_elo_modified": 1481.91
+        "current_elo_standard": 1469.47,
+        "current_elo_modified": 1464.84
       },
       "predictions": [
         {
@@ -761,9 +921,9 @@
           "predicted_winner_id": 16825,
           "win_probability": 0.5072,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 16825,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3318,
@@ -771,9 +931,9 @@
           "predicted_winner_id": 22629,
           "win_probability": 0.5098,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": false,
+          "actual_winner_id": 16825,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3327,
@@ -781,9 +941,9 @@
           "predicted_winner_id": 16825,
           "win_probability": 0.5685,
           "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-          "was_correct": null,
-          "actual_winner_id": null,
-          "graded_at": null
+          "was_correct": true,
+          "actual_winner_id": 16825,
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -792,9 +952,9 @@
         "predicted_winner_id": 16825,
         "win_probability": 0.5072,
         "snapshot_at": "2026-12-05T02:01:43.757135+00:00",
-        "was_correct": null,
-        "actual_winner_id": null,
-        "graded_at": null
+        "was_correct": true,
+        "actual_winner_id": 16825,
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     }
   ],

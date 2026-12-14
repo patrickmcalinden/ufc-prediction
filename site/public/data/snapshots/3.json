@@ -274,10 +274,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 36,
-        "record_losses": 18,
+        "record_losses": 19,
         "record_draws": 1,
-        "current_elo_standard": 1571.37,
-        "current_elo_modified": 1575.18
+        "current_elo_standard": 1552.54,
+        "current_elo_modified": 1553.36
       },
       "fighter_b": {
         "fighter_id": 56,
@@ -536,11 +536,11 @@
         "name": "Jared Gordon",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 21,
+        "record_wins": 22,
         "record_losses": 10,
         "record_draws": 0,
-        "current_elo_standard": 1509.33,
-        "current_elo_modified": 1499.59
+        "current_elo_standard": 1528.15,
+        "current_elo_modified": 1526.92
       },
       "predictions": [
         {

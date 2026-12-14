@@ -266,7 +266,7 @@
           "snapshot_at": "2026-11-14T02:02:44.194481+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3201,
@@ -276,7 +276,7 @@
           "snapshot_at": "2026-11-14T02:02:44.194481+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3214,
@@ -286,7 +286,7 @@
           "snapshot_at": "2026-11-14T02:02:44.194481+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -297,7 +297,7 @@
         "snapshot_at": "2026-11-14T02:02:44.194481+00:00",
         "was_correct": null,
         "actual_winner_id": null,
-        "graded_at": "2026-12-07T02:01:50.296848+00:00"
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -678,11 +678,11 @@
         "name": "Jared Gordon",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 21,
+        "record_wins": 22,
         "record_losses": 10,
         "record_draws": 0,
-        "current_elo_standard": 1509.33,
-        "current_elo_modified": 1499.59
+        "current_elo_standard": 1528.15,
+        "current_elo_modified": 1526.92
       },
       "fighter_b": {
         "fighter_id": 72,

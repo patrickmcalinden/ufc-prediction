@@ -148,10 +148,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 21,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1607.85,
-        "current_elo_modified": 1642.26
+        "current_elo_standard": 1592.65,
+        "current_elo_modified": 1620.66
       },
       "fighter_b": {
         "fighter_id": 100,
@@ -362,7 +362,7 @@
           "snapshot_at": "2026-05-24T04:28:28.933050+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 2681,
@@ -372,7 +372,7 @@
           "snapshot_at": "2026-05-24T04:28:28.933050+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -383,7 +383,7 @@
         "snapshot_at": "2026-05-24T04:28:28.933050+00:00",
         "was_correct": null,
         "actual_winner_id": null,
-        "graded_at": "2026-12-07T02:01:50.296848+00:00"
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     },
     {
@@ -536,11 +536,11 @@
         "name": "Cody Haddon",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 9,
+        "record_wins": 10,
         "record_losses": 1,
         "record_draws": 0,
-        "current_elo_standard": 1545.36,
-        "current_elo_modified": 1549.0
+        "current_elo_standard": 1563.09,
+        "current_elo_modified": 1575.02
       },
       "predictions": [
         {
@@ -651,11 +651,11 @@
         "name": "Angela Hill",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 19,
+        "record_wins": 20,
         "record_losses": 16,
         "record_draws": 0,
-        "current_elo_standard": 1504.93,
-        "current_elo_modified": 1502.01
+        "current_elo_standard": 1521.38,
+        "current_elo_modified": 1521.41
       },
       "fighter_b": {
         "fighter_id": 116,
