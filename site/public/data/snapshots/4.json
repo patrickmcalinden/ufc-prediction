@@ -148,10 +148,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 10,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1493.05,
-        "current_elo_modified": 1492.13
+        "current_elo_standard": 1476.77,
+        "current_elo_modified": 1474.71
       },
       "fighter_b": {
         "fighter_id": 74,
@@ -537,10 +537,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 10,
-        "record_losses": 2,
+        "record_losses": 3,
         "record_draws": 0,
-        "current_elo_standard": 1557.93,
-        "current_elo_modified": 1561.35
+        "current_elo_standard": 1540.8,
+        "current_elo_modified": 1539.7
       },
       "predictions": [
         {

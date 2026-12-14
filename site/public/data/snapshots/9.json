@@ -400,10 +400,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 20,
-        "record_losses": 9,
+        "record_losses": 10,
         "record_draws": 0,
-        "current_elo_standard": 1539.45,
-        "current_elo_modified": 1543.14
+        "current_elo_standard": 1525.23,
+        "current_elo_modified": 1522.97
       },
       "fighter_b": {
         "fighter_id": 16983,

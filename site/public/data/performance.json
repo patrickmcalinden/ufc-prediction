@@ -8,21 +8,21 @@
   "by_model": {
     "v1": {
       "totals": {
-        "graded": 274,
-        "correct": 154,
-        "wrong": 120,
-        "accuracy": 0.5620437956204379,
-        "log_loss": 0.6834141533342584
+        "graded": 286,
+        "correct": 157,
+        "wrong": 129,
+        "accuracy": 0.548951048951049,
+        "log_loss": 0.689447686044139
       },
       "per_event": [
         {
           "event_id": 1144,
           "name": "UFC 335: Oliveira vs. Lopes",
           "event_date": "2026-12-12",
-          "n_picks": 9,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 9
+          "n_picks": 12,
+          "n_correct": 3,
+          "n_wrong": 9,
+          "n_pending": 0
         },
         {
           "event_id": 1139,
@@ -226,32 +226,32 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 112,
-          "actual_win_rate": 0.5,
+          "n": 117,
+          "actual_win_rate": 0.49572649572649574,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 72,
-          "actual_win_rate": 0.5833333333333334,
+          "n": 75,
+          "actual_win_rate": 0.56,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 44,
-          "actual_win_rate": 0.5909090909090909,
+          "n": 45,
+          "actual_win_rate": 0.5777777777777777,
           "bucket_center": 0.625
         },
         {
           "bin": 3,
-          "n": 20,
-          "actual_win_rate": 0.75,
+          "n": 21,
+          "actual_win_rate": 0.7619047619047619,
           "bucket_center": 0.675
         },
         {
           "bin": 4,
-          "n": 21,
-          "actual_win_rate": 0.5714285714285714,
+          "n": 23,
+          "actual_win_rate": 0.5217391304347826,
           "bucket_center": 0.725
         },
         {
@@ -443,6 +443,14 @@
           "n_correct_so_far": 154,
           "n_picks_so_far": 274,
           "accuracy_so_far": 0.5620437956204379
+        },
+        {
+          "event_id": 1144,
+          "event_date": "2026-12-12",
+          "event_name": "UFC 335: Oliveira vs. Lopes",
+          "n_correct_so_far": 157,
+          "n_picks_so_far": 286,
+          "accuracy_so_far": 0.548951048951049
         }
       ],
       "meta": {
@@ -519,21 +527,21 @@
     },
     "v2": {
       "totals": {
-        "graded": 274,
-        "correct": 150,
-        "wrong": 124,
-        "accuracy": 0.5474452554744526,
-        "log_loss": 0.7021545965453638
+        "graded": 286,
+        "correct": 155,
+        "wrong": 131,
+        "accuracy": 0.541958041958042,
+        "log_loss": 0.7054293346596114
       },
       "per_event": [
         {
           "event_id": 1144,
           "name": "UFC 335: Oliveira vs. Lopes",
           "event_date": "2026-12-12",
-          "n_picks": 9,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 9
+          "n_picks": 12,
+          "n_correct": 5,
+          "n_wrong": 7,
+          "n_pending": 0
         },
         {
           "event_id": 1139,
@@ -737,20 +745,20 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 89,
-          "actual_win_rate": 0.43820224719101125,
+          "n": 91,
+          "actual_win_rate": 0.42857142857142855,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 63,
-          "actual_win_rate": 0.6190476190476191,
+          "n": 67,
+          "actual_win_rate": 0.6119402985074627,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 38,
-          "actual_win_rate": 0.47368421052631576,
+          "n": 41,
+          "actual_win_rate": 0.4634146341463415,
           "bucket_center": 0.625
         },
         {
@@ -761,8 +769,8 @@
         },
         {
           "bin": 4,
-          "n": 20,
-          "actual_win_rate": 0.5,
+          "n": 22,
+          "actual_win_rate": 0.5454545454545454,
           "bucket_center": 0.725
         },
         {
@@ -773,8 +781,8 @@
         },
         {
           "bin": 6,
-          "n": 13,
-          "actual_win_rate": 0.5384615384615384,
+          "n": 14,
+          "actual_win_rate": 0.5,
           "bucket_center": 0.825
         },
         {
@@ -966,6 +974,14 @@
           "n_correct_so_far": 150,
           "n_picks_so_far": 274,
           "accuracy_so_far": 0.5474452554744526
+        },
+        {
+          "event_id": 1144,
+          "event_date": "2026-12-12",
+          "event_name": "UFC 335: Oliveira vs. Lopes",
+          "n_correct_so_far": 155,
+          "n_picks_so_far": 286,
+          "accuracy_so_far": 0.541958041958042
         }
       ],
       "meta": {
@@ -1089,21 +1105,21 @@
     },
     "v3": {
       "totals": {
-        "graded": 128,
-        "correct": 78,
-        "wrong": 50,
-        "accuracy": 0.609375,
-        "log_loss": 0.6522835428677313
+        "graded": 140,
+        "correct": 84,
+        "wrong": 56,
+        "accuracy": 0.6,
+        "log_loss": 0.6562164072524326
       },
       "per_event": [
         {
           "event_id": 1144,
           "name": "UFC 335: Oliveira vs. Lopes",
           "event_date": "2026-12-12",
-          "n_picks": 9,
-          "n_correct": 0,
-          "n_wrong": 0,
-          "n_pending": 9
+          "n_picks": 12,
+          "n_correct": 6,
+          "n_wrong": 6,
+          "n_pending": 0
         },
         {
           "event_id": 1139,
@@ -1199,32 +1215,32 @@
       "calibration": [
         {
           "bin": 0,
-          "n": 29,
-          "actual_win_rate": 0.5517241379310345,
+          "n": 32,
+          "actual_win_rate": 0.53125,
           "bucket_center": 0.525
         },
         {
           "bin": 1,
-          "n": 31,
-          "actual_win_rate": 0.4838709677419355,
+          "n": 33,
+          "actual_win_rate": 0.48484848484848486,
           "bucket_center": 0.575
         },
         {
           "bin": 2,
-          "n": 22,
-          "actual_win_rate": 0.5454545454545454,
+          "n": 24,
+          "actual_win_rate": 0.5416666666666666,
           "bucket_center": 0.625
         },
         {
           "bin": 3,
-          "n": 15,
+          "n": 17,
           "actual_win_rate": 1.0,
           "bucket_center": 0.675
         },
         {
           "bin": 4,
-          "n": 22,
-          "actual_win_rate": 0.5909090909090909,
+          "n": 24,
+          "actual_win_rate": 0.5416666666666666,
           "bucket_center": 0.725
         },
         {
@@ -1235,8 +1251,8 @@
         },
         {
           "bin": 6,
-          "n": 3,
-          "actual_win_rate": 0.6666666666666666,
+          "n": 4,
+          "actual_win_rate": 0.75,
           "bucket_center": 0.825
         }
       ],
@@ -1320,6 +1336,14 @@
           "n_correct_so_far": 78,
           "n_picks_so_far": 128,
           "accuracy_so_far": 0.609375
+        },
+        {
+          "event_id": 1144,
+          "event_date": "2026-12-12",
+          "event_name": "UFC 335: Oliveira vs. Lopes",
+          "n_correct_so_far": 84,
+          "n_picks_so_far": 140,
+          "accuracy_so_far": 0.6
         }
       ],
       "meta": {

@@ -314,10 +314,10 @@
         "nickname": null,
         "weight_class": null,
         "record_wins": 10,
-        "record_losses": 3,
+        "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1493.05,
-        "current_elo_modified": 1492.13
+        "current_elo_standard": 1476.77,
+        "current_elo_modified": 1474.71
       },
       "fighter_b": {
         "fighter_id": 15793,
@@ -850,7 +850,7 @@
           "snapshot_at": "2026-10-10T01:01:54.323495+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3013,
@@ -860,7 +860,7 @@
           "snapshot_at": "2026-10-10T01:01:54.323495+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         },
         {
           "prediction_id": 3025,
@@ -870,7 +870,7 @@
           "snapshot_at": "2026-10-10T01:01:54.323495+00:00",
           "was_correct": null,
           "actual_winner_id": null,
-          "graded_at": "2026-12-07T02:01:50.296848+00:00"
+          "graded_at": "2026-12-14T02:03:22.707180+00:00"
         }
       ],
       "prediction": {
@@ -881,7 +881,7 @@
         "snapshot_at": "2026-10-10T01:01:54.323495+00:00",
         "was_correct": null,
         "actual_winner_id": null,
-        "graded_at": "2026-12-07T02:01:50.296848+00:00"
+        "graded_at": "2026-12-14T02:03:22.707180+00:00"
       }
     }
   ],

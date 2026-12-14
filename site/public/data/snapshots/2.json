@@ -462,11 +462,11 @@
         "name": "Junior Tafa",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 7,
+        "record_wins": 8,
         "record_losses": 6,
         "record_draws": 0,
-        "current_elo_standard": 1463.79,
-        "current_elo_modified": 1457.34
+        "current_elo_standard": 1482.18,
+        "current_elo_modified": 1479.72
       },
       "fighter_b": {
         "fighter_id": 36,

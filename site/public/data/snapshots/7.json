@@ -84,11 +84,11 @@
         "name": "Alex Pereira",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 13,
+        "record_wins": 14,
         "record_losses": 4,
         "record_draws": 0,
-        "current_elo_standard": 1625.25,
-        "current_elo_modified": 1677.13
+        "current_elo_standard": 1640.45,
+        "current_elo_modified": 1698.73
       },
       "fighter_b": {
         "fighter_id": 132,
@@ -399,11 +399,11 @@
         "name": "Diego Lopes",
         "nickname": null,
         "weight_class": null,
-        "record_wins": 28,
+        "record_wins": 29,
         "record_losses": 8,
         "record_draws": 0,
-        "current_elo_standard": 1577.77,
-        "current_elo_modified": 1617.17
+        "current_elo_standard": 1598.74,
+        "current_elo_modified": 1649.36
       },
       "fighter_b": {
         "fighter_id": 140,
